@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "music": [
+    {
+      "id": "1",
+      "title": "Boopul Raag Yaman",
+      "artist": "Dheeraj Solanki",
+      "category": "Raga",
+      "audio": "songs/boopul-raag-yaman-orchestral-backdrop-for-emotional-renewal-and-grounding-510567.mp3",
+      "cover": "covers/April-Blog-images---square-.png"
+    }
+  ]
+}
